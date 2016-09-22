@@ -1,11 +1,13 @@
 ## Signup :
-![](https://github.com/pptik/Mobile--Derek-Locator/blob/master/Screen%20Shot%202016-09-22%20at%201.39.12%20PM.png?raw=true)
+![](https://github.com/pptik/Mobile--Derek-Locator/blob/master/Screen%20Shot%202016-09-22%20at%203.23.52%20PM.png?raw=true)
 
-**PARAM**
+**PARAM (Role : 1, 2, 3)**
 
 name : nama
 
 email : email
+
+nomor_telepon : nomor hp
 
 user : username
 
@@ -30,8 +32,24 @@ Id unit adalah id mobil derek. Misal Plat Nomor, diisi jika role saat signup = 2
 ## Sigin :
 ![](https://github.com/pptik/Mobile--Derek-Locator/blob/master/Screen%20Shot%202016-09-22%20at%201.48.13%20PM.png?raw=true)
 
-**PARAM**
+**PARAM (Role : 1, 2, 3)**
 
 user : username
 
 pass : password
+
+## Add report (Panic button) :
+
+![](https://github.com/pptik/Mobile--Derek-Locator/blob/master/Screen%20Shot%202016-09-22%20at%203.24.17%20PM.png?raw=true)
+
+**PARAM (Role : 3)**
+
+user : username
+
+location : lokasi user berada
+
+latitude : latitude gps
+
+longitude : longitude gps
+
+nomor_telepon : nomor telepon user

@@ -38,7 +38,7 @@ user : username
 
 pass : password
 
-## Add report (Panic button) :
+## Add report (Panic button) 👍 
 
 ![](https://github.com/pptik/Mobile--Derek-Locator/blob/master/Screen%20Shot%202016-09-22%20at%203.24.17%20PM.png?raw=true)
 
@@ -53,3 +53,17 @@ latitude : latitude gps
 longitude : longitude gps
 
 nomor_telepon : nomor telepon user
+
+## Update Location (Only for driver) :
+
+![](https://github.com/pptik/Mobile--Derek-Locator/blob/master/Screen%20Shot%202016-09-27%20at%2010.36.18%20AM.png?raw=true)
+
+**PARAM (Role : 2)**
+
+user : username
+
+location : lokasi user berada
+
+latitude : latitude gps
+
+longitude : longitude gps
